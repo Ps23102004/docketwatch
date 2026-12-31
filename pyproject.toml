@@ -12,7 +12,7 @@ license = {text = "MIT"}
 dependencies = [
     "requests",
     "pyyaml",
-    "llm-ladder",
+    "llm-ladder @ git+https://github.com/Ps23102004/llm-ladder.git@be82c24",
     "typer",
     "rich",
 ]
@@ -22,6 +22,9 @@ dev = ["pytest"]
 
 [project.scripts]
 docketwatch = "docketwatch.cli:app"
+
+[tool.hatch.metadata]
+allow-direct-references = true
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/docketwatch"]
